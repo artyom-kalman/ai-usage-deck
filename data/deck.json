@@ -1,0 +1,1287 @@
+{
+ "rows": 1636573,
+ "nCountries": 121,
+ "nRegions": 652,
+ "nMetrics": 53,
+ "world": {
+  "use": {
+   "work": 43.36,
+   "coursework": 16.45,
+   "personal": 40.2
+  },
+  "topics": [
+   {
+    "name": "Content Creation & Copywriting",
+    "pct": 22.7
+   },
+   {
+    "name": "Education & Learning",
+    "pct": 13.2
+   },
+   {
+    "name": "Software Development",
+    "pct": 11.5
+   },
+   {
+    "name": "Research & Intelligence",
+    "pct": 10.9
+   },
+   {
+    "name": "Hobbies & Lifestyle",
+    "pct": 9.5
+   },
+   {
+    "name": "Business Process & Operations",
+    "pct": 4.7
+   },
+   {
+    "name": "Document Processing & Extraction",
+    "pct": 4.3
+   },
+   {
+    "name": "Data Analysis & Business Intelligence",
+    "pct": 3.8
+   }
+  ]
+ },
+ "countries": {
+  "MDG": {
+   "index": 0.1,
+   "work": 45.5,
+   "coursework": 25.59,
+   "personal": 28.91,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "SVK": {
+   "index": 1.43,
+   "work": 37.27,
+   "coursework": 18.05,
+   "personal": 44.68,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "MAR": {
+   "index": 0.9,
+   "work": 34.51,
+   "coursework": 34.89,
+   "personal": 30.6,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "SGP": {
+   "index": 5.81,
+   "work": 46.75,
+   "coursework": 10.97,
+   "personal": 42.28,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "IRL": {
+   "index": 3.23,
+   "work": 36.26,
+   "coursework": 15.8,
+   "personal": 47.94,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "QAT": {
+   "index": 1.66,
+   "work": 50.85,
+   "coursework": 11.65,
+   "personal": 37.51,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "TTO": {
+   "index": 1.05,
+   "work": 44.66,
+   "coursework": 15.85,
+   "personal": 39.48,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "MNG": {
+   "index": 1.37,
+   "work": 32.84,
+   "coursework": 34.11,
+   "personal": 33.05,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "ROU": {
+   "index": 1.37,
+   "work": 38.96,
+   "coursework": 18.05,
+   "personal": 42.99,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "POL": {
+   "index": 1.33,
+   "work": 41.77,
+   "coursework": 12.31,
+   "personal": 45.92,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "LBN": {
+   "index": 0.96,
+   "work": 43.89,
+   "coursework": 25.52,
+   "personal": 30.59,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "TGO": {
+   "index": 0.22,
+   "work": 39.53,
+   "coursework": 26.3,
+   "personal": 34.17,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "KWT": {
+   "index": 0.92,
+   "work": 40.06,
+   "coursework": 15.11,
+   "personal": 44.83,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "HND": {
+   "index": 0.26,
+   "work": 46.47,
+   "coursework": 21.92,
+   "personal": 31.61,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "SVN": {
+   "index": 2.13,
+   "work": 41.55,
+   "coursework": 18.19,
+   "personal": 40.27,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "IDN": {
+   "index": 0.46,
+   "work": 29.41,
+   "coursework": 45.88,
+   "personal": 24.71,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "OMN": {
+   "index": 0.73,
+   "work": 43.16,
+   "coursework": 25.03,
+   "personal": 31.81,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "GRC": {
+   "index": 1.51,
+   "work": 47.13,
+   "coursework": 13.57,
+   "personal": 39.3,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "IRQ": {
+   "index": 0.24,
+   "work": 23.54,
+   "coursework": 34.54,
+   "personal": 41.92,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "URY": {
+   "index": 1.89,
+   "work": 46.76,
+   "coursework": 17.11,
+   "personal": 36.13,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "NOR": {
+   "index": 4.04,
+   "work": 31.17,
+   "coursework": 26.38,
+   "personal": 42.45,
+   "type": "personal",
+   "top": "Education & Learning"
+  },
+  "SWE": {
+   "index": 2.98,
+   "work": 38.11,
+   "coursework": 16.93,
+   "personal": 44.96,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "SEN": {
+   "index": 0.41,
+   "work": 36.99,
+   "coursework": 34.91,
+   "personal": 28.1,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "NLD": {
+   "index": 3.9,
+   "work": 40.82,
+   "coursework": 14.64,
+   "personal": 44.54,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "PHL": {
+   "index": 0.44,
+   "work": 45.01,
+   "coursework": 23.09,
+   "personal": 31.9,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "MYS": {
+   "index": 0.87,
+   "work": 46.28,
+   "coursework": 19.82,
+   "personal": 33.9,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "UGA": {
+   "index": 0.11,
+   "work": 42.06,
+   "coursework": 33.12,
+   "personal": 24.82,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "PRI": {
+   "index": 1.68,
+   "work": 40.99,
+   "coursework": 16.1,
+   "personal": 42.9,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "LKA": {
+   "index": 0.56,
+   "work": 38.98,
+   "coursework": 34.98,
+   "personal": 26.04,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "FRA": {
+   "index": 3.97,
+   "work": 34.23,
+   "coursework": 17.65,
+   "personal": 48.11,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "GBR": {
+   "index": 3.35,
+   "work": 39.02,
+   "coursework": 17.5,
+   "personal": 43.47,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "TUR": {
+   "index": 0.64,
+   "work": 40.37,
+   "coursework": 16.29,
+   "personal": 43.34,
+   "type": "personal",
+   "top": "Software Development"
+  },
+  "USA": {
+   "index": 3.87,
+   "work": 41.32,
+   "coursework": 8.94,
+   "personal": 49.74,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "PER": {
+   "index": 1.05,
+   "work": 36.17,
+   "coursework": 41.87,
+   "personal": 21.96,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "GEO": {
+   "index": 1.8,
+   "work": 41.99,
+   "coursework": 12.29,
+   "personal": 45.72,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "ITA": {
+   "index": 1.7,
+   "work": 42.89,
+   "coursework": 16.19,
+   "personal": 40.93,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "THA": {
+   "index": 0.73,
+   "work": 53.12,
+   "coursework": 9.84,
+   "personal": 37.04,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "HUN": {
+   "index": 1.07,
+   "work": 37.87,
+   "coursework": 17.02,
+   "personal": 45.11,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "KEN": {
+   "index": 0.34,
+   "work": 51.15,
+   "coursework": 18.8,
+   "personal": 30.05,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "VNM": {
+   "index": 0.53,
+   "work": 53.13,
+   "coursework": 20.38,
+   "personal": 26.5,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "MEX": {
+   "index": 0.63,
+   "work": 44.97,
+   "coursework": 21.08,
+   "personal": 33.95,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "PRT": {
+   "index": 3.32,
+   "work": 43.8,
+   "coursework": 17.91,
+   "personal": 38.29,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "TWN": {
+   "index": 2.08,
+   "work": 47.06,
+   "coursework": 12.04,
+   "personal": 40.9,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "SAU": {
+   "index": 0.93,
+   "work": 47.26,
+   "coursework": 16.59,
+   "personal": 36.16,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "FIN": {
+   "index": 2.19,
+   "work": 38.49,
+   "coursework": 12.85,
+   "personal": 48.67,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "KOR": {
+   "index": 3.78,
+   "work": 47.24,
+   "coursework": 14.9,
+   "personal": 37.86,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "KAZ": {
+   "index": 0.71,
+   "work": 36.37,
+   "coursework": 23.06,
+   "personal": 40.57,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "LTU": {
+   "index": 2.28,
+   "work": 38.72,
+   "coursework": 17.48,
+   "personal": 43.8,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "LVA": {
+   "index": 2.37,
+   "work": 38.17,
+   "coursework": 18.58,
+   "personal": 43.25,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "NGA": {
+   "index": 0.24,
+   "work": 47.64,
+   "coursework": 17.63,
+   "personal": 34.73,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "UKR": {
+   "index": 0.78,
+   "work": 40.61,
+   "coursework": 18.77,
+   "personal": 40.61,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "GTM": {
+   "index": 0.37,
+   "work": 39.3,
+   "coursework": 32.03,
+   "personal": 28.67,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "ZAF": {
+   "index": 0.46,
+   "work": 44.13,
+   "coursework": 25.67,
+   "personal": 30.2,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "ISR": {
+   "index": 3.05,
+   "work": 53.32,
+   "coursework": 9.42,
+   "personal": 37.26,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "NZL": {
+   "index": 4.84,
+   "work": 43.16,
+   "coursework": 19.57,
+   "personal": 37.27,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "JPN": {
+   "index": 1.91,
+   "work": 47.0,
+   "coursework": 5.85,
+   "personal": 47.15,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "PRY": {
+   "index": 0.59,
+   "work": 48.79,
+   "coursework": 17.3,
+   "personal": 33.91,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "SRB": {
+   "index": 1.31,
+   "work": 46.02,
+   "coursework": 11.66,
+   "personal": 42.32,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "JOR": {
+   "index": 0.64,
+   "work": 37.1,
+   "coursework": 30.02,
+   "personal": 32.88,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "NPL": {
+   "index": 0.41,
+   "work": 34.07,
+   "coursework": 31.95,
+   "personal": 33.98,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "GHA": {
+   "index": 0.38,
+   "work": 37.78,
+   "coursework": 29.57,
+   "personal": 32.64,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "HRV": {
+   "index": 1.8,
+   "work": 43.57,
+   "coursework": 13.53,
+   "personal": 42.9,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "UZB": {
+   "index": 0.3,
+   "work": 22.81,
+   "coursework": 32.67,
+   "personal": 44.52,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "IND": {
+   "index": 0.3,
+   "work": 44.14,
+   "coursework": 19.95,
+   "personal": 35.92,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "PAK": {
+   "index": 0.31,
+   "work": 40.32,
+   "coursework": 29.74,
+   "personal": 29.94,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "PAN": {
+   "index": 1.28,
+   "work": 44.87,
+   "coursework": 22.08,
+   "personal": 33.05,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "TUN": {
+   "index": 1.4,
+   "work": 27.94,
+   "coursework": 51.52,
+   "personal": 20.54,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "TZA": {
+   "index": 0.07,
+   "work": 44.55,
+   "coursework": 30.18,
+   "personal": 25.26,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "BFA": {
+   "index": 0.15,
+   "work": 30.98,
+   "coursework": 38.76,
+   "personal": 30.26,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "BWA": {
+   "index": 0.52,
+   "work": 35.48,
+   "coursework": 37.33,
+   "personal": 27.19,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "ARM": {
+   "index": 0.95,
+   "work": 46.18,
+   "coursework": 14.08,
+   "personal": 39.74,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "ALB": {
+   "index": 1.02,
+   "work": 42.01,
+   "coursework": 20.97,
+   "personal": 37.02,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "BHR": {
+   "index": 1.5,
+   "work": 39.06,
+   "coursework": 25.11,
+   "personal": 35.83,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "AGO": {
+   "index": 0.1,
+   "work": 37.46,
+   "coursework": 28.51,
+   "personal": 34.02,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "COG": {
+   "index": 0.24,
+   "work": 33.77,
+   "coursework": 31.38,
+   "personal": 34.85,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "BIH": {
+   "index": 0.61,
+   "work": 43.38,
+   "coursework": 14.91,
+   "personal": 41.71,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "ARE": {
+   "index": 2.84,
+   "work": 54.63,
+   "coursework": 9.09,
+   "personal": 36.28,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "ARG": {
+   "index": 1.48,
+   "work": 46.87,
+   "coursework": 19.32,
+   "personal": 33.81,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "MUS": {
+   "index": 1.74,
+   "work": 49.36,
+   "coursework": 17.84,
+   "personal": 32.8,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "KHM": {
+   "index": 0.21,
+   "work": 45.64,
+   "coursework": 19.67,
+   "personal": 34.69,
+   "type": "work",
+   "top": "Software Development"
+  },
+  "KGZ": {
+   "index": 0.35,
+   "work": 32.53,
+   "coursework": 22.76,
+   "personal": 44.71,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "RWA": {
+   "index": 0.2,
+   "work": 41.62,
+   "coursework": 34.76,
+   "personal": 23.62,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "MOZ": {
+   "index": 0.08,
+   "work": 31.88,
+   "coursework": 43.32,
+   "personal": 24.8,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "ISL": {
+   "index": 4.02,
+   "work": 36.46,
+   "coursework": 14.6,
+   "personal": 48.94,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "MDA": {
+   "index": 1.45,
+   "work": 36.7,
+   "coursework": 25.14,
+   "personal": 38.16,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "MLT": {
+   "index": 4.0,
+   "work": 48.04,
+   "coursework": 17.64,
+   "personal": 34.32,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "NAM": {
+   "index": 0.44,
+   "work": 35.85,
+   "coursework": 36.38,
+   "personal": 27.78,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "HTI": {
+   "index": 0.14,
+   "work": 29.88,
+   "coursework": 29.3,
+   "personal": 40.81,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "ZMB": {
+   "index": 0.15,
+   "work": 36.41,
+   "coursework": 34.72,
+   "personal": 28.87,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "LUX": {
+   "index": 4.85,
+   "work": 42.82,
+   "coursework": 12.18,
+   "personal": 45.0,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "JAM": {
+   "index": 0.66,
+   "work": 43.29,
+   "coursework": 18.73,
+   "personal": 37.98,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "ZWE": {
+   "index": 0.2,
+   "work": 38.14,
+   "coursework": 39.57,
+   "personal": 22.29,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "SLV": {
+   "index": 0.59,
+   "work": 43.34,
+   "coursework": 27.67,
+   "personal": 28.99,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "MKD": {
+   "index": 0.98,
+   "work": 41.86,
+   "coursework": 17.89,
+   "personal": 40.25,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "PSE": {
+   "index": 0.43,
+   "work": 36.74,
+   "coursework": 36.66,
+   "personal": 26.59,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "AUS": {
+   "index": 6.4,
+   "work": 42.67,
+   "coursework": 20.69,
+   "personal": 36.64,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "AUT": {
+   "index": 2.61,
+   "work": 37.2,
+   "coursework": 18.17,
+   "personal": 44.62,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "AZE": {
+   "index": 0.43,
+   "work": 36.25,
+   "coursework": 18.88,
+   "personal": 44.87,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "BEL": {
+   "index": 3.8,
+   "work": 32.84,
+   "coursework": 28.26,
+   "personal": 38.9,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "BEN": {
+   "index": 0.39,
+   "work": 39.95,
+   "coursework": 27.03,
+   "personal": 33.02,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "BGD": {
+   "index": 0.11,
+   "work": 36.45,
+   "coursework": 27.07,
+   "personal": 36.48,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "BGR": {
+   "index": 1.36,
+   "work": 46.14,
+   "coursework": 10.66,
+   "personal": 43.2,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "BOL": {
+   "index": 0.56,
+   "work": 33.71,
+   "coursework": 43.26,
+   "personal": 23.02,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "BRA": {
+   "index": 0.96,
+   "work": 57.35,
+   "coursework": 11.52,
+   "personal": 31.12,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "CAN": {
+   "index": 4.13,
+   "work": 42.11,
+   "coursework": 8.25,
+   "personal": 49.64,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "CHE": {
+   "index": 5.02,
+   "work": 38.78,
+   "coursework": 17.3,
+   "personal": 43.92,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "CHL": {
+   "index": 1.84,
+   "work": 47.89,
+   "coursework": 21.73,
+   "personal": 30.38,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "CIV": {
+   "index": 0.3,
+   "work": 40.62,
+   "coursework": 27.57,
+   "personal": 31.81,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "CMR": {
+   "index": 0.38,
+   "work": 32.4,
+   "coursework": 41.1,
+   "personal": 26.5,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "COL": {
+   "index": 1.18,
+   "work": 45.4,
+   "coursework": 30.08,
+   "personal": 24.52,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "CRI": {
+   "index": 1.57,
+   "work": 45.48,
+   "coursework": 21.21,
+   "personal": 33.31,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "CYP": {
+   "index": 3.08,
+   "work": 52.16,
+   "coursework": 9.11,
+   "personal": 38.73,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "CZE": {
+   "index": 1.84,
+   "work": 39.61,
+   "coursework": 15.29,
+   "personal": 45.1,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "DEU": {
+   "index": 2.4,
+   "work": 37.62,
+   "coursework": 13.65,
+   "personal": 48.73,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "DNK": {
+   "index": 3.57,
+   "work": 35.36,
+   "coursework": 25.31,
+   "personal": 39.33,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  },
+  "DOM": {
+   "index": 0.67,
+   "work": 46.5,
+   "coursework": 18.37,
+   "personal": 35.13,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "DZA": {
+   "index": 0.56,
+   "work": 21.8,
+   "coursework": 47.12,
+   "personal": 31.08,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "ECU": {
+   "index": 0.58,
+   "work": 38.63,
+   "coursework": 38.64,
+   "personal": 22.73,
+   "type": "coursework",
+   "top": "Content Creation & Copywriting"
+  },
+  "EGY": {
+   "index": 0.36,
+   "work": 40.78,
+   "coursework": 28.15,
+   "personal": 31.07,
+   "type": "coursework",
+   "top": "Education & Learning"
+  },
+  "ESP": {
+   "index": 2.69,
+   "work": 42.28,
+   "coursework": 19.22,
+   "personal": 38.5,
+   "type": "work",
+   "top": "Content Creation & Copywriting"
+  },
+  "EST": {
+   "index": 3.21,
+   "work": 40.38,
+   "coursework": 12.67,
+   "personal": 46.95,
+   "type": "personal",
+   "top": "Content Creation & Copywriting"
+  }
+ },
+ "topTopic": {
+  "Content Creation & Copywriting": 100,
+  "Education & Learning": 19,
+  "Software Development": 2
+ },
+ "types": {
+  "coursework": {
+   "n": 39,
+   "index": 0.53,
+   "work": 35.69,
+   "coursework": 34.49,
+   "personal": 29.82
+  },
+  "work": {
+   "n": 40,
+   "index": 1.55,
+   "work": 46.9,
+   "coursework": 18.36,
+   "personal": 34.74
+  },
+  "personal": {
+   "n": 42,
+   "index": 2.32,
+   "work": 39.87,
+   "coursework": 15.95,
+   "personal": 44.18
+  }
+ },
+ "silhouette": {
+  "2": 0.47,
+  "3": 0.387,
+  "4": 0.383,
+  "5": 0.382,
+  "6": 0.4
+ },
+ "korea": {
+  "index": 3.78,
+  "work": 47.24,
+  "coursework": 14.9,
+  "personal": 37.86,
+  "indexRank": 14,
+  "topics": [
+   {
+    "name": "Content Creation & Copywriting",
+    "korea": 27.3,
+    "world": 22.7,
+    "rank": 15
+   },
+   {
+    "name": "Education & Learning",
+    "korea": 11.2,
+    "world": 13.2,
+    "rank": 99
+   },
+   {
+    "name": "Software Development",
+    "korea": 10.4,
+    "world": 11.5,
+    "rank": 97
+   },
+   {
+    "name": "Research & Intelligence",
+    "korea": 13.5,
+    "world": 10.9,
+    "rank": 3
+   },
+   {
+    "name": "Hobbies & Lifestyle",
+    "korea": 6.4,
+    "world": 9.5,
+    "rank": 85
+   },
+   {
+    "name": "Business Process & Operations",
+    "korea": 4.2,
+    "world": 4.7,
+    "rank": 44
+   }
+  ]
+ },
+ "regions": {
+  "KR-11": {
+   "en": "Seoul",
+   "ko": "서울",
+   "capital": true,
+   "work": 48.07,
+   "coursework": 13.6,
+   "personal": 38.33,
+   "education": 10.41,
+   "research": 14.51
+  },
+  "KR-26": {
+   "en": "Busan",
+   "ko": "부산",
+   "capital": false,
+   "work": 41.81,
+   "coursework": 18.05,
+   "personal": 40.14,
+   "education": 12.7,
+   "research": 13.27
+  },
+  "KR-27": {
+   "en": "Daegu",
+   "ko": "대구",
+   "capital": false,
+   "work": 39.2,
+   "coursework": 20.69,
+   "personal": 40.11,
+   "education": 15.39,
+   "research": 12.23
+  },
+  "KR-28": {
+   "en": "Incheon",
+   "ko": "인천",
+   "capital": true,
+   "work": 51.5,
+   "coursework": 15.47,
+   "personal": 33.03,
+   "education": 10.78,
+   "research": 11.31
+  },
+  "KR-29": {
+   "en": "Gwangju",
+   "ko": "광주",
+   "capital": false,
+   "work": 44.25,
+   "coursework": 21.17,
+   "personal": 34.58,
+   "education": 15.08,
+   "research": 9.15
+  },
+  "KR-30": {
+   "en": "Daejeon",
+   "ko": "대전",
+   "capital": false,
+   "work": 44.63,
+   "coursework": 22.92,
+   "personal": 32.45,
+   "education": 15.24,
+   "research": 13.86
+  },
+  "KR-31": {
+   "en": "Ulsan",
+   "ko": "울산",
+   "capital": false,
+   "work": 38.79,
+   "coursework": 19.53,
+   "personal": 41.68,
+   "education": 14.32,
+   "research": 11.72
+  },
+  "KR-41": {
+   "en": "Gyeonggi",
+   "ko": "경기",
+   "capital": true,
+   "work": 48.01,
+   "coursework": 13.85,
+   "personal": 38.14,
+   "education": 11.27,
+   "research": 11.39
+  },
+  "KR-42": {
+   "en": "Gangwon",
+   "ko": "강원",
+   "capital": false,
+   "work": 40.26,
+   "coursework": 18.19,
+   "personal": 41.55,
+   "education": 13.2,
+   "research": 10.31
+  },
+  "KR-43": {
+   "en": "N. Chungcheong",
+   "ko": "충북",
+   "capital": false,
+   "work": 39.87,
+   "coursework": 22.74,
+   "personal": 37.39,
+   "education": 16.0,
+   "research": 10.51
+  },
+  "KR-44": {
+   "en": "S. Chungcheong",
+   "ko": "충남",
+   "capital": false,
+   "work": 41.01,
+   "coursework": 21.02,
+   "personal": 37.97,
+   "education": 12.73,
+   "research": 10.19
+  },
+  "KR-45": {
+   "en": "N. Jeolla",
+   "ko": "전북",
+   "capital": false,
+   "work": 39.84,
+   "coursework": 22.53,
+   "personal": 37.63,
+   "education": 15.28,
+   "research": 10.16
+  },
+  "KR-46": {
+   "en": "S. Jeolla",
+   "ko": "전남",
+   "capital": false,
+   "work": 44.98,
+   "coursework": 14.89,
+   "personal": 40.12,
+   "education": 13.05,
+   "research": 11.68
+  },
+  "KR-47": {
+   "en": "N. Gyeongsang",
+   "ko": "경북",
+   "capital": false,
+   "work": 41.27,
+   "coursework": 24.96,
+   "personal": 33.77,
+   "education": 17.2,
+   "research": 10.32
+  },
+  "KR-48": {
+   "en": "S. Gyeongsang",
+   "ko": "경남",
+   "capital": false,
+   "work": 39.69,
+   "coursework": 19.87,
+   "personal": 40.43,
+   "education": 14.16,
+   "research": 12.8
+  },
+  "KR-49": {
+   "en": "Jeju",
+   "ko": "제주",
+   "capital": false,
+   "work": 44.57,
+   "coursework": 14.48,
+   "personal": 40.95,
+   "education": 13.4,
+   "research": 10.36
+  },
+  "KR-50": {
+   "en": "Sejong",
+   "ko": "세종",
+   "capital": false,
+   "work": 54.12,
+   "coursework": 15.52,
+   "personal": 30.36,
+   "education": 11.65,
+   "research": 15.39
+  }
+ },
+ "capital": {
+  "work": 49.19,
+  "coursework": 14.31,
+  "personal": 36.5,
+  "education": 10.82
+ },
+ "rest": {
+  "work": 42.45,
+  "coursework": 19.75,
+  "personal": 37.8,
+  "education": 14.24
+ },
+ "unmapped": [
+  "BHR",
+  "MLT",
+  "MUS",
+  "SGP"
+ ]
+}
